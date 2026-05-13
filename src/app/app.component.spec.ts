@@ -26,10 +26,10 @@ describe('AppComponent', () => {
     expect(app.title).toEqual('angular-14-crud-example');
   });
 
-  it('should render title', () => {
+  it('should render navbar brand', () => {
     const fixture = TestBed.createComponent(AppComponent);
     fixture.detectChanges();
     const compiled = fixture.nativeElement as HTMLElement;
-    expect(compiled.querySelector('.content span')?.textContent).toContain('angular-14-crud-example app is running!');
+    expect(compiled.querySelector('.navbar-brand')?.textContent).toContain('bezKoder');
   });
 });
