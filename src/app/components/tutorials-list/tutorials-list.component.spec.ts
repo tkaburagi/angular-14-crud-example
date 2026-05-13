@@ -1,4 +1,7 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
+import { HttpClientTestingModule } from '@angular/common/http/testing';
+import { FormsModule } from '@angular/forms';
+import { NO_ERRORS_SCHEMA } from '@angular/core';
 
 import { TutorialsListComponent } from './tutorials-list.component';
 
@@ -8,7 +11,9 @@ describe('TutorialsListComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ TutorialsListComponent ]
+      imports: [HttpClientTestingModule, FormsModule],
+      declarations: [TutorialsListComponent],
+      schemas: [NO_ERRORS_SCHEMA]
     })
     .compileComponents();
 
